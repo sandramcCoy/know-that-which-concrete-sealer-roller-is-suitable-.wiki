@@ -38,3 +38,4 @@ Apply concrete sealer with a three/4-inch nap paint curler. It's in particular m
 <strong>Conclusion</strong>
 
 Using a concrete sealer, as cited above, is of maximum importance in case you do not need to spend even extra cash on repairing damaged ornamental concrete. Sealers ensure the durability of your concrete so even though it looks like greater work; it's far really worth it in the long run. Besides, even if it's time consuming, it is a fairly easy task to do.
+<p style="text-align: right;"><strong>Date:12 March 2019 </strong></p>
